@@ -8,9 +8,9 @@ A collection of applied AI and business process automation case studies from my 
 
 | Project | Approach | Status at reporting |
 | --- | --- | --- |
-| [Housing Incident Report Assistant](#1-housing-incident-report-assistant) | Natural-language input to structured document drafts | Built; frontline testing |
+| [Housing Incident Report Assistant](#1-housing-incident-report-assistant) | Natural-language input to structured document drafts | In use |
 | [HR Letter Drafting Agent](#2-hr-letter-drafting-agent) | Template-driven document automation | In use |
-| [Policy Agent](#3-policy-agent) | Grounded answers with source attribution | Built; internal validation |
+| [Policy Agent](#3-policy-agent) | Grounded answers with source attribution | In use |
 | [Childcare Enrollment Planner](#4-childcare-enrollment-planner) | Deterministic spreadsheet automation | In use |
 
 ## 1. Housing Incident Report Assistant
